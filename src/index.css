@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+  --app-bg: #111111;
+  --panel-bg: #212121;
+  --surface-bg: #2d2d2d;
+  --surface-2-bg: #1e1e1e;
+  --sidebar-bg: #111111;
+  --modal-bg: #1a1a1a;
+  --input-bg: #2d2d2d;
+  --border-color: #374151;
+  --border-soft: rgba(55, 65, 81, 0.5);
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --accent: #3b82f6;
+  --accent-soft: rgba(59, 130, 246, 0.12);
+}
+
+:root[data-theme="light"] {
+  --app-bg: #f5f7fb;
+  --panel-bg: #ffffff;
+  --surface-bg: #f0f4fa;
+  --surface-2-bg: #e9eef7;
+  --sidebar-bg: #ffffff;
+  --modal-bg: #ffffff;
+  --input-bg: #ffffff;
+  --border-color: #d7deea;
+  --border-soft: rgba(215, 222, 234, 0.9);
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-tertiary: #6b7280;
+  --accent: #2563eb;
+  --accent-soft: rgba(37, 99, 235, 0.12);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    --app-bg: #111111;
+    --panel-bg: #212121;
+    --surface-bg: #2d2d2d;
+    --surface-2-bg: #1e1e1e;
+    --sidebar-bg: #111111;
+    --modal-bg: #1a1a1a;
+    --input-bg: #2d2d2d;
+    --border-color: #374151;
+    --border-soft: rgba(55, 65, 81, 0.5);
+    --text-primary: #e5e7eb;
+    --text-secondary: #9ca3af;
+    --text-tertiary: #6b7280;
+    --accent: #3b82f6;
+    --accent-soft: rgba(59, 130, 246, 0.12);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] {
+    --app-bg: #f5f7fb;
+    --panel-bg: #ffffff;
+    --surface-bg: #f0f4fa;
+    --surface-2-bg: #e9eef7;
+    --sidebar-bg: #ffffff;
+    --modal-bg: #ffffff;
+    --input-bg: #ffffff;
+    --border-color: #d7deea;
+    --border-soft: rgba(215, 222, 234, 0.9);
+    --text-primary: #111827;
+    --text-secondary: #4b5563;
+    --text-tertiary: #6b7280;
+    --accent: #2563eb;
+    --accent-soft: rgba(37, 99, 235, 0.12);
+  }
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--app-bg);
+  color: var(--text-primary);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.theme-app {
+  background: var(--app-bg);
+  color: var(--text-primary);
+}
+
+.theme-panel {
+  background: var(--panel-bg);
+  color: var(--text-primary);
+}
+
+.theme-sidebar {
+  background: var(--sidebar-bg);
+  color: var(--text-primary);
+}
+
+.theme-surface {
+  background: var(--surface-bg);
+}
+
+.theme-surface-2 {
+  background: var(--surface-2-bg);
+}
+
+.theme-modal {
+  background: var(--modal-bg);
+  color: var(--text-primary);
+}
+
+.theme-border {
+  border-color: var(--border-color);
+}
+
+.theme-border-soft {
+  border-color: var(--border-soft);
+}
+
+.theme-text-primary {
+  color: var(--text-primary);
+}
+
+.theme-text-secondary {
+  color: var(--text-secondary);
+}
+
+.theme-text-tertiary {
+  color: var(--text-tertiary);
+}
+
+.theme-accent {
+  color: var(--accent);
+}
+
+.theme-accent-bg {
+  background: var(--accent-soft);
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
